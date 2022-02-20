@@ -15,8 +15,7 @@ For other programming languages, it should be possible to write a similar code l
 
 > Note 1: The sent Python file should have valid syntax.
 
-> Note 2: Above example uses `type4py.com`, our public API. Use `localhost:5001` instead of `type4py.com` if Type4Py's Docker image is running.
-
+> Note 2: Above example uses `https://type4py.com`, our public API. Use `http://localhost:5001` instead if Type4Py's Docker image is running. See [here](https://github.com/saltudelft/type4py/wiki/Type4Py's-Local-Model) for the usage of Type4Py's Docker images.
 
 # JSON Response
 A dummy response is shown below to describe the JSON's fields:
