@@ -1,3 +1,11 @@
+# Requirements
+To use Type4Py's local model, the minimum system requirements are as follows:
+- [Docker](https://www.docker.com/)
+- At least 4 CPU threads with 4GB of free memory or higher.
+
+> Note: If you have Docker Desktop, allocate the said resources in preferences. See [here](https://docs.docker.com/desktop/mac/#resources) for more info.
+
+# Installation
 Type4Py's pre-trained model is provided in a Docker image, which can be queried locally without requesting our central server `type4py.com`.
 To use the local model, simply, follow the below two steps:
 
