@@ -22,3 +22,6 @@ The local model can now be queried via Rest API at `localhost:5001`. Check out t
 
 > Note: Concerning privacy, the local model runs fully on your machine and no data is sent to any external server.
 
+## Usage in VS Code
+After the installation, the dockerized local model can also be used in the VS Code extension. Check out this [tutorial video](https://twitter.com/amir_mir93/status/1497618559169617923?s=20&t=PaxE9t0zPP6XkPCxrDSeFQ).
+
